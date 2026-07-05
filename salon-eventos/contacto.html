@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacto y Reservas | Mundo Fiesta</title>
+<meta name="description" content="Contactanos para reservar la fecha del cumpleaños infantil de tus sueños.">
+<link rel="icon" href="./images/favicon-icono-globo.png">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="navbar">
+    <a href="./index.html" class="brand"><span class="balloon-icon">🎈</span> Mundo Fiesta</a>
+    <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false"><span></span></button>
+    <ul class="nav-menu">
+      <li><a href="./index.html">Inicio</a></li>
+      <li><a href="./nosotros.html">Nosotros</a></li>
+      <li><a href="./servicios.html">Servicios</a></li>
+      <li><a href="./ofertas.html">Ofertas</a></li>
+      <li><a href="./ubicacion.html">Ubicación</a></li>
+      <li><a href="./contacto.html" class="cta-nav active">Reservar</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="section">
+  <div class="container">
+    <span class="eyebrow">Hablemos</span>
+    <h1 class="section-title text-center">Contacto y Reservas</h1>
+    <p class="section-subtitle">Contanos sobre el evento que estás soñando para tu hijo y te ayudamos a hacerlo realidad.</p>
+
+    <div class="contact-wrap mt-40">
+
+      <form class="contact-form" id="contact-form">
+        <h3>Envianos tu consulta</h3>
+
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Ej: María González" required>
+
+        <label for="fecha">Fecha del evento</label>
+        <input type="date" id="fecha" name="fecha" required>
+
+        <label for="telefono">Teléfono</label>
+        <input type="tel" id="telefono" name="telefono" placeholder="Ej: +54 9 11 1234-5678" required>
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Contanos la edad del festejado, cantidad de invitados y qué combo te interesa..." required></textarea>
+
+        <button type="submit" class="btn btn-primary btn-block">Enviar consulta</button>
+
+        <div class="form-success" id="form-success">
+          ¡Gracias! Tu consulta fue registrada. Nos pondremos en contacto a la brevedad. 🎉
+        </div>
+        <p class="form-note">* Este formulario es una demostración visual. Para una respuesta inmediata, escribinos por WhatsApp.</p>
+      </form>
+
+      <div class="contact-side">
+        <div class="contact-card">
+          <h3>💬 Escribinos directo</h3>
+          <p>La forma más rápida de reservar tu fecha es por WhatsApp.</p>
+          <a href="https://wa.me/50000000000" target="_blank" rel="noopener" class="btn btn-whatsapp btn-block">Chatear por WhatsApp</a>
+        </div>
+
+        <div class="contact-card">
+          <h3>📍 Datos de contacto</h3>
+          <p>Av. Siempre Viva 742<br>Lun a Sáb, 9:00 a 20:00 hs<br>Tel: +54 9 11 1234-5678</p>
+        </div>
+
+        <div class="contact-card">
+          <h3>🌐 Seguinos en redes</h3>
+          <div class="social-row">
+            <a class="social-btn fb" href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">📘</a>
+            <a class="social-btn ig" href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">📸</a>
+            <a class="social-btn tt" href="https://tiktok.com" target="_blank" rel="noopener" aria-label="TikTok">🎵</a>
+            <a class="social-btn wa" href="https://wa.me/50000000000" target="_blank" rel="noopener" aria-label="WhatsApp">📱</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-col">
+      <div class="footer-brand">🎈 Mundo Fiesta</div>
+      <p>El salón de eventos infantiles donde nacen los mejores recuerdos.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navegación</h4>
+      <a href="./index.html">Inicio</a>
+      <a href="./nosotros.html">Nosotros</a>
+      <a href="./servicios.html">Servicios</a>
+      <a href="./ofertas.html">Ofertas</a>
+    </div>
+    <div class="footer-col">
+      <h4>Visítanos</h4>
+      <a href="./ubicacion.html">Cómo llegar</a>
+      <a href="./contacto.html">Contacto y reservas</a>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 Mundo Fiesta. Todos los derechos reservados.</div>
+</footer>
+
+<a class="whatsapp-float" href="https://wa.me/50000000000" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp">📱</a>
+
+<script src="./js/main.js"></script>
+</body>
+</html>
